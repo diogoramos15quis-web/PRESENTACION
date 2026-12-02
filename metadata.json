@@ -1,0 +1,8 @@
+{
+  "name": "MISHKIPOPS — Presentación Interactiva",
+  "description": "Cereal fortificado con hierro heminico, saborizado con fresas y estevia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
